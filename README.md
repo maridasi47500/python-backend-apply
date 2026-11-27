@@ -6,3 +6,4 @@ python or rails backend front end , front end family,  date , sport
 - application forms to apply to jobs
 - select a sport
 - post photo/videos
+- pick a place to travel to where yoll get an embellished photos account , life seem different 
